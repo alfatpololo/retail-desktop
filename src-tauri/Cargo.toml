@@ -1,0 +1,24 @@
+[package]
+name = "retail-mkasir"
+version = "0.1.0"
+description = "Retail MKasir Desktop (Tauri)"
+authors = ["you"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+serialport = "4.6"
+
+[profile.release]
+panic = "abort"
+lto = true
+codegen-units = 1
+strip = true
+
+
